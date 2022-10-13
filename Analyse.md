@@ -1,3 +1,8 @@
+# Opdracht
+
+Ontwerp en maak een component / website voor een bedrijf en presenteer het resultaat. <br>
+Userstory: Platform bouwen voor persoonlijke omgeving waarin dagboek wordt bijgehouden.
+
 # Analyse 
 
 Tijdens het presentatie van de Vini-Mini (Opdracht). Heb ik begrepen dat Vini-Mini een nieuwe bedrijf is en dat ze best wel veel dingen moeten aanpassen in hun website. <br>
