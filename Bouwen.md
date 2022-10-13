@@ -56,13 +56,15 @@ In Box1 en 2 alleen maar tekst maar Box3 heb ik een mooie design gemaakt met beh
 ![image](https://user-images.githubusercontent.com/112857932/195596017-cccd5591-052a-40ee-8401-6a8144e5a494.png)
 
 
-In Box4 heb ik een chatbox gebouwd daar ben ik wel trots op, voor de duidelijkheid ik heb alleen html/css gebruikt.
-
-
+In Box4 heb ik een chatbox gebouwd daar ben ik wel trots op, voor de duidelijkheid ik heb alleen html/css gebruikt. <br>
+Hieronder een foto van het resultaat. 
+<br>
+![image](https://user-images.githubusercontent.com/112857932/195597531-3ae6d57b-4137-491e-bf9e-93ec86c4f429.png)
 
 ## 3de Pagina -kalender
 
 Deze kalender heb ik van een andere website gepakt.
+
 
 
 
